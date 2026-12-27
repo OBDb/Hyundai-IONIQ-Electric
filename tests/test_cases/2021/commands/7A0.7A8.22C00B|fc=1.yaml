@@ -1,6 +1,10 @@
 command_id: 7A0.7A8.22C00B|fc=1
 test_cases:
 - expected_values:
+    IONIQEV_TT_FL: 17
+    IONIQEV_TT_FR: 18
+    IONIQEV_TT_RL: 16
+    IONIQEV_TT_RR: 18
     IONIQPHEV_TP_FL: 34.6
     IONIQPHEV_TP_FR: 34.6
     IONIQPHEV_TP_RL: 34.6
